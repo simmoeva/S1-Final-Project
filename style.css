@@ -1,0 +1,103 @@
+.button {
+    background-color: black;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 20px;
+    margin: 20px;
+    font-size: 50px;
+    border: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: darkgray;
+    color: black;
+}
+
+body {
+    background-color: lightgray;
+    margin: 0;
+}
+
+
+
+body.skyline {
+    background-image: url(https://vastphotos.com/files/uploads/photos/10588/chicago-skyline-photo-l.jpg?v=20240918062827);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover
+}
+body.history {
+    background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Chicago_skyline%2C_1930s_%28NBY_3132%29.jpg/2560px-Chicago_skyline%2C_1930s_%28NBY_3132%29.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+body.landmark{
+    background-image: url(https://images.unsplash.com/photo-1597933534024-debb6104af15?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=60&w=3000);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover
+}
+body.attraction {
+    background-image: url(https://navypier.org/wp-content/uploads/2022/12/centennial-wheel-1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover
+}
+body.food {
+    background-image: url(https://media.cntraveler.com/photos/5aa6c37839877c0712aff8de/16%3A9/w_2560%2Cc_limit/BURT%27S-PLACE_Jeff-Marini_2018_IMG_1324.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover
+}
+body.sports {
+    background-image: url(https://p1.hippopx.com/preview/718/85/147/panoramic-field-horizontal-plane-outdoors.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover
+}
+
+
+
+
+
+/* how to create shadows from the words: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-shadow */
+/* header __ selects elements tht are only in header (https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/header) */
+header h1 {
+    font-size: 60px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+header p {
+    font-size: 25px;
+    color: white;
+    text-shadow: 1px 1px 3px black;
+}
+
+#textborder {
+    font-size: 25px;
+    text-shadow: 1px 1px 1px white
+}
+
+.float-image {
+    width: 40%;
+    border-radius: 15px;
+    float: right;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px black;
+}
+
+.historyImg {
+    width: 40%;
+    border-radius: 15px;
+    margin: 10px;
+    box-shadow: 0 0 15px black;
+}
